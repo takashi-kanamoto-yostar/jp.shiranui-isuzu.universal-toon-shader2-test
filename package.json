@@ -1,0 +1,19 @@
+{
+  "name": "jp.shiranui-isuzu.kinematic-solver",
+  "displayName": "Kinematic Solver",
+  "version": "0.0.1-preview.1",
+  "author": "Shiranui_Isuzu",
+  "unity": "2023.2",
+  "description": "A package that provides a kinematic solver for Unity.",
+  "keywords": [
+    "kinematic",
+    "solver"
+  ],
+  "dependencies": {
+    "com.unity.mathematics": "1.2.1",
+    "com.unity.burst": "1.8.9"
+  },
+  "publishConfig": {
+    "registry": "http://160.16.50.50:4873"
+  }
+}

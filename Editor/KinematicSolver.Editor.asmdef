@@ -1,0 +1,18 @@
+{
+    "name": "KinematicSolver.Editor",
+    "rootNamespace": "KinematicSolver",
+    "references": [
+        "GUID:c1ec0e207788ed5459301c84cbad5962"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
