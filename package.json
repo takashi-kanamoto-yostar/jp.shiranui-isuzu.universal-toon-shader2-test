@@ -1,17 +1,19 @@
 {
-  "name": "jp.shiranui-isuzu.kinematic-solver",
-  "displayName": "Kinematic Solver",
-  "version": "0.0.1-preview.1",
+  "name": "jp.shiranui-isuzu.universal-toon-shader2-test",
+  "displayName": "ITS2 Test",
+  "version": "0.0.2-preview.1",
   "author": "Shiranui_Isuzu",
-  "unity": "2023.2",
-  "description": "A package that provides a kinematic solver for Unity.",
+  "unity": "6000.1",
+  "description": "A test package for the ITS2.",
   "keywords": [
-    "kinematic",
-    "solver"
+    "shader",
+    "universal",
+    "toon",
+    "test"
   ],
   "dependencies": {
-    "com.unity.mathematics": "1.2.1",
-    "com.unity.burst": "1.8.9"
+    "com.unity.render-pipelines.universal": "17.1.0",
+    "jp.shiranui-isuzu.universal-toon-shader2": "5.3.0"
   },
   "publishConfig": {
     "registry": "http://160.16.50.50:4873"
